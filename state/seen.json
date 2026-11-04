@@ -2,6 +2,7 @@
   "seen": [
     "CISA:CVE-2026-109618",
     "CISA:CVE-2026-109619",
+    "CISA:CVE-2026-119977",
     "PHP:https://www.php.net/index.php#2026-10-20-1",
     "PHP:https://www.php.net/index.php#2026-10-21-5",
     "PHP:https://www.php.net/index.php#2026-10-26-1",
